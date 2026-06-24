@@ -1,0 +1,6 @@
+{
+  "name": "KAMOF",
+  "description": "Next-generation AI-powered, quantum-ready, blockchain-secured GitHub platform for futuristic developers.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
